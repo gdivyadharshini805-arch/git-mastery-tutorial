@@ -1,2 +1,2 @@
 # git-mastery-tutorial
-By Kuttachi
+By K--t--c-i
